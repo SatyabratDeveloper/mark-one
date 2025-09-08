@@ -12,7 +12,7 @@ const Button = ({
     type === "primary"
       ? "from-red-700 to-red-500 hover:from-red-500 hover:to-red-700 text-white"
       : type === "secondary"
-      ? "border border-red-400 from-red-700 to-red-500 hover:from-red-500 hover:to-red-700 text-white shadow-red-900/75"
+      ? "border border-red-400 from-red-700 to-red-600 hover:from-red-500 hover:to-red-700 text-white shadow-red-900/75"
       : "";
 
   let buttonSize =

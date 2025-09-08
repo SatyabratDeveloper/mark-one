@@ -6,7 +6,7 @@ import { MapPin, Phone, Mail } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-gradient-to-tr from-gray-100 to-gray-50 py-12 px-6 md:px-12 lg:px-24">
+    <footer className="bg-gradient-to-tr from-gray-300 to-gray-100 py-12 px-4 md:px-6 lg:px-12 xl:px-24">
       <div className="lg:flex lg:justify-between space-y-10 lg:space-y-0 text-sm text-gray-700 font-medium">
         {/* Company Info */}
         <div>

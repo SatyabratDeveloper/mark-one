@@ -25,7 +25,7 @@ const DisruptionHighlight = () => {
       </p>
 
       {/* Bullet points */}
-      <div className="max-w-2xl bg-accent text-sm md:text-base xl:text-lg text-gray-900 px-5 sm:px-8 py-3 sm:py-6 rounded-2xl mb-8 space-y-3 z-10">
+      <div className="max-w-2xl bg-accent/75 text-sm md:text-base xl:text-lg text-gray-900 px-5 sm:px-8 py-3 sm:py-6 rounded-2xl mb-8 space-y-3 z-10">
         {bullets.map((bullet, idx) => (
           <div
             key={idx}
