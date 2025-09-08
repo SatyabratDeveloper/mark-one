@@ -10,7 +10,7 @@ const Footer = () => {
       <div className="lg:flex lg:justify-between space-y-10 lg:space-y-0 text-sm text-gray-700 font-medium">
         {/* Company Info */}
         <div>
-          <img src={Logo} alt="Mark One" className="h-7 lg:h-5.5 xl:h-7" />
+          <img src={Logo} alt="Mark 1" className="h-7 lg:h-5.5 xl:h-7" />
           <p className="mt-4 leading-relaxed max-w-sm">
             Learn more about how we can help your company streamline customer
             communications, deliver 24×7 support, and optimize solutions to
@@ -25,7 +25,17 @@ const Footer = () => {
                 to={socialMediaLink.to}
                 className="hover:text-blue-400 transition-colors duration-300"
               >
-                <socialMediaLink.icon className="size-8 sm:size-7" />
+                {socialMediaLink.icon ? (
+                  <socialMediaLink.icon
+                    className={`size-8 ${socialMediaLink.hoverColor} text-black  opacity-75 hover:opacity-100 transition`}
+                  />
+                ) : (
+                  <img
+                    src={socialMediaLink.img}
+                    alt="X Icon"
+                    className={`size-8 ${socialMediaLink.hoverColor} opacity-80 hover:opacity-100 transition`}
+                  />
+                )}
               </Link>
             ))}
           </div>
@@ -54,7 +64,7 @@ const Footer = () => {
           </h3>
           {/* Office Address */}
           <div className="mb-2">
-            <p>Mark One Technocoms Private Limited</p>
+            <p>MARK 1 Private Limited</p>
             <div className="mt-1 flex items-start gap-2">
               <MapPin size={16} className="mt-1 flex-shrink-0" />
               <div>
@@ -88,7 +98,7 @@ const Footer = () => {
           </div>
 
           {/* Email */}
-          <div className="flex items-center gap-2">
+          {/* <div className="flex items-center gap-2">
             <Mail size={16} />
             <Link
               to="mailto:hello@markone.example"
@@ -96,13 +106,13 @@ const Footer = () => {
             >
               hello@markone.example
             </Link>
-          </div>
+          </div> */}
         </div>
       </div>
 
       {/* Bottom Line */}
       <div className="mt-12 border-t border-gray-300 pt-6 text-center text-sm font-medium text-gray-500">
-        © {new Date().getFullYear()} Mark One. All rights reserved.
+        © {new Date().getFullYear()} MARK 1. All rights reserved.
       </div>
     </footer>
   );

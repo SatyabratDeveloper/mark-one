@@ -2,6 +2,7 @@ import SupportImg from "@/assets/support.jpg";
 import WorldImg from "@/assets/world.jpg";
 import TeamImg from "@/assets/team.jpg";
 import CloudImg from "@/assets/cloud.jpg";
+import xIconImg from "@/assets/icons/x-icon.svg";
 import {
   Facebook,
   Instagram,
@@ -76,10 +77,34 @@ export const navItems = [
 ];
 
 export const socialMediaLinks = [
-  { id: 1, label: "facebook", to: "#", icon: Facebook },
-  { id: 2, label: "instagram", to: "#", icon: Instagram },
-  { id: 3, label: "linkedin", to: "#", icon: Linkedin },
-  { id: 4, label: "twitter", to: "#", icon: Twitter },
+  {
+    id: 1,
+    label: "twitter",
+    to: "#",
+    img: xIconImg,
+    hoverColor: "hover:text-blue-700",
+  },
+  {
+    id: 2,
+    label: "instagram",
+    to: "#",
+    icon: Instagram,
+    hoverColor: "hover:text-[#E4405F]",
+  },
+  {
+    id: 3,
+    label: "linkedin",
+    to: "#",
+    icon: Linkedin,
+    hoverColor: "hover:text-[#0077B5]",
+  },
+  {
+    id: 4,
+    label: "facebook",
+    to: "#",
+    icon: Facebook,
+    hoverColor: "hover:text-[#1877F2]",
+  },
 ];
 
 export const quickLinks = [
@@ -258,7 +283,7 @@ export const finalCta = {
     { label: "Apply for Cloud Hosting", href: "/contact?type=cloud" },
     { label: "Talk to an Advisor", href: "/contact?type=advisor" },
   ],
-  footer: "Pitch in. Plug in. Power up—with Mark One.",
+  footer: "Pitch in. Plug in. Power up—with MARK 1.",
 };
 
 export const missionList = [

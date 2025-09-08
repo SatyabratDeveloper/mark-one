@@ -63,7 +63,7 @@ const Header = () => {
         {/* Logo or Brand Name - Visible on all screens */}
         <div className="flex-shrink-0">
           <Link to="/">
-            <img src={Logo} alt="Mark One" className="h-7 lg:h-5.5 xl:h-7" />
+            <img src={Logo} alt="Mark 1" className="h-7 lg:h-5.5 xl:h-7" />
           </Link>
         </div>
 
