@@ -113,9 +113,10 @@ const CloudHosting = () => {
         <div className="flex gap-3 z-10">
           <Link to="/contact">
             <Button
-              type="primary"
+              type="secondary"
               size="lg"
               label="Host Your Startup in Our Vaults"
+              buttonClassName="w-62"
             />
           </Link>
           <Link to="/contact">
@@ -123,6 +124,7 @@ const CloudHosting = () => {
               type="secondary"
               size="lg"
               label="Invest in the Future of Cloud"
+              buttonClassName="w-62"
             />
           </Link>
         </div>

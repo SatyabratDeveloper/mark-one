@@ -23,12 +23,7 @@ const About = () => {
           {/* CTA Button */}
           <div className="mt-8">
             <Link to="/about">
-              <Button
-                type="primary"
-                size="lg"
-                label="Learn More"
-                buttonClassName="w-fit"
-              />
+              <Button type="primary" size="lg" label="Learn More" />
             </Link>
           </div>
         </div>
