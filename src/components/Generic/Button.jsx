@@ -5,6 +5,7 @@ const Button = ({
   Icon,
   iconClass,
   buttonClassName = "",
+  children,
 }) => {
   let buttonClass =
     type === "primary"
@@ -24,7 +25,7 @@ const Button = ({
     <div
       className={`bg-gradient-to-tr text-center rounded-sm shadow-md transition duration-500 cursor-pointer ${buttonClass} ${buttonSize} ${buttonClassName}`}
     >
-      {label || (Icon && <Icon className={iconClass} />)}
+      {children || label || (Icon && <Icon className={iconClass} />)}
     </div>
   );
 };
