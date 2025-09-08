@@ -7,6 +7,7 @@ import Outsourcing from "./Outsourcing/Outsourcing";
 import TechnologyServices from "./TechnologyServices/TechnologyServices";
 import OfficeWorkspace from "./OfficeWorkspace/OfficeWorkspace";
 import WhyMarkOne from "./WhyMarkOne/WhyMarkOne";
+import Contact from "./Contact/Contact";
 
 export {
   Home,
@@ -18,4 +19,5 @@ export {
   TechnologyServices,
   OfficeWorkspace,
   WhyMarkOne,
+  Contact,
 };

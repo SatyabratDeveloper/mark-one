@@ -28,6 +28,16 @@ function CardHeader({ className, ...props }) {
   );
 }
 
+function CardContentWrapper({ className, ...props }) {
+  return (
+    <div
+      data-slot="card-content-wrapper"
+      className={`w-full ${className}`}
+      {...props}
+    />
+  );
+}
+
 function CardTitle({ className, ...props }) {
   return (
     <div
@@ -92,4 +102,5 @@ export {
   CardAction,
   CardDescription,
   CardContent,
+  CardContentWrapper,
 };
