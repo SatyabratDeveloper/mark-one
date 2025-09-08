@@ -18,6 +18,7 @@ import {
   TechnologyServices,
   OfficeWorkspace,
   WhyMarkOne,
+  Contact,
 } from "./pages";
 
 const router = createBrowserRouter(
@@ -35,6 +36,7 @@ const router = createBrowserRouter(
       <Route path="technology-services" element={<TechnologyServices />} />
       <Route path="office-and-workspace" element={<OfficeWorkspace />} />
       <Route path="why-mark-one" element={<WhyMarkOne />} />
+      <Route path="contact" element={<Contact />} />
     </Route>
   )
 );

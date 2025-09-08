@@ -13,6 +13,7 @@ import WorkspaceSolutions from "./Home/WorkspaceSolutions";
 import Button from "./Generic/Button.jsx";
 import BgBoxEffect from "./Effects/BgBoxEffect";
 import WhyMarkOneCards from "./Generic/WhyMarkOneCards";
+import Contact from "./Home/Contact";
 
 export {
   Header,
@@ -30,4 +31,5 @@ export {
   Button,
   BgBoxEffect,
   WhyMarkOneCards,
+  Contact,
 };
