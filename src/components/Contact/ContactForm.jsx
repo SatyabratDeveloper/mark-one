@@ -24,7 +24,9 @@ const ContactForm = () => {
   const [isError, setIsError] = useState(false);
   const [hasSubmitted, setHasSubmitted] = useState(false);
   const [selectValues, setSelectValues] = useState(initialSelectValues);
+  // const [file, setFile] = useState(null);
 
+  // Validate selects
   const validateSelects = () => {
     let isValid = true;
     for (const field of ContactFormFields) {
@@ -48,6 +50,7 @@ const ContactForm = () => {
       setStatusMessage("Thanks for contacting us! We'll get back to you soon.");
       formRef.current?.reset();
       setSelectValues(initialSelectValues);
+      // setFile(null);
       setHasSubmitted(false);
     } else if (state.errors) {
       setIsError(true);
@@ -55,6 +58,7 @@ const ContactForm = () => {
     }
   }, [state, hasSubmitted]);
 
+  // Function to submit form
   const onSubmit = (e) => {
     e.preventDefault();
     const isSelectValid = validateSelects();
@@ -63,6 +67,14 @@ const ContactForm = () => {
       setHasSubmitted(true);
       return;
     }
+
+    // ! Add upload a file
+    // If user selected Upload your Pitch Deck but didn’t attach a file
+    // if (selectValues["Inquiry Type"] === "Upload your Pitch Deck" && !file) {
+    //   setIsError(true);
+    //   setStatusMessage("Please upload your pitch deck before submitting.");
+    //   return;
+    // }
 
     setHasSubmitted(true);
     handleSubmit(e);
@@ -91,6 +103,7 @@ const ContactForm = () => {
           ref={formRef}
           onSubmit={onSubmit}
           className="grid grid-cols-1 sm:grid-cols-2 gap-6"
+          encType="multipart/form-data"
         >
           {ContactFormFields.map((field) => (
             <div
@@ -161,6 +174,29 @@ const ContactForm = () => {
                     field={field.name}
                     errors={state.errors}
                   />
+
+                  {/* Show upload input if user selects "Upload your Pitch Deck" */}
+                  {/* {selectValues[field.name] === "Upload your Pitch Deck" && (
+                    <div className="mt-4">
+                      <input
+                        type="file"
+                        onChange={(e) => {
+                          const uploadedFile = e.target.files[0];
+                          // Instead of sending the file, upload it elsewhere & save the link
+                          setFile(uploadedFile.name);
+                        }}
+                        className="w-full text-sm text-gray-700 border border-gray-300 rounded-md px-4 py-3 hover:cursor-pointer"
+                      />
+                      <input
+                        type="hidden"
+                        name="pitchDeckLink"
+                        value={file || ""}
+                      />
+                      <p className="text-xs text-gray-500 mt-1">
+                        Accepted: PDF/PPT up to 25MB
+                      </p>
+                    </div>
+                  )} */}
                 </>
               )}
 

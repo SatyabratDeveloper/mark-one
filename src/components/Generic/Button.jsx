@@ -6,6 +6,7 @@ const Button = ({
   iconClass,
   buttonClassName = "",
   children,
+  disabled,
 }) => {
   let buttonClass =
     type === "primary"
@@ -22,11 +23,13 @@ const Button = ({
       : "text-[10px] xl:text-xs font-semibold px-2 lg:px-3 py-1.5 lg:py-2";
 
   return (
-    <div
+    <button
+      type="submit"
+      disabled={disabled}
       className={`bg-gradient-to-tr text-center rounded-sm shadow-md transition duration-500 cursor-pointer ${buttonClass} ${buttonSize} ${buttonClassName}`}
     >
       {children || label || (Icon && <Icon className={iconClass} />)}
-    </div>
+    </button>
   );
 };
 
