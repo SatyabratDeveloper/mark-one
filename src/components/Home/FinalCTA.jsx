@@ -19,18 +19,38 @@ const FinalCTA = () => {
       </h2>
 
       {/* CTA Buttons */}
-      <div className="mt-4 grid grid-cols-2 md:grid-cols-4 gap-x-4 gap-y-2 z-10">
+      <div className="mt-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-2 z-10">
         <Link to="/contact">
-          <Button type="primary" size="lg" label="Upload Pitch Deck" />
+          <Button
+            type="secondary"
+            size="lg"
+            label="Upload Pitch Deck"
+            buttonClassName="w-50"
+          />
         </Link>
         <Link to="/contact">
-          <Button type="secondary" size="lg" label="Request Dataset" />
+          <Button
+            type="secondary"
+            size="lg"
+            label="Request Dataset"
+            buttonClassName="w-50"
+          />
         </Link>
         <Link to="/contact">
-          <Button type="secondary" size="lg" label="Apply for Cloud Hosting" />
+          <Button
+            type="secondary"
+            size="lg"
+            label="Apply for Cloud Hosting"
+            buttonClassName="w-50"
+          />
         </Link>
         <Link to="/contact">
-          <Button type="secondary" size="lg" label="Talk to an Advisor" />
+          <Button
+            type="secondary"
+            size="lg"
+            label="Talk to an Advisor"
+            buttonClassName="w-50"
+          />
         </Link>
       </div>
 

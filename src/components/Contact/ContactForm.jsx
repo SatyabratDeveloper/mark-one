@@ -225,6 +225,7 @@ const ContactForm = () => {
               size="lg"
               className="w-full flex items-center justify-center gap-2"
               disabled={state.submitting}
+              buttonClassName="w-full"
             >
               {state.submitting && <Loader2 className="animate-spin w-5 h-5" />}
               {state.submitting ? "Submitting..." : "Submit"}

@@ -106,13 +106,13 @@ export const hero = {
       id: 2,
       label: "Order a Dataset",
       href: "/contact",
-      type: "secondary",
+      type: "primary",
     },
     {
       id: 3,
       label: "Host on Our Cloud",
       href: "/contact",
-      type: "secondary",
+      type: "primary",
     },
   ],
 };
@@ -137,7 +137,7 @@ export const pillars = [
     cta: {
       label: "Order a Dataset",
       href: "/contact?type=dataset",
-      type: "secondary",
+      type: "primary",
     },
   },
   {
@@ -148,7 +148,7 @@ export const pillars = [
     cta: {
       label: "Host Your Startup in Our Vaults",
       href: "/contact?type=cloud",
-      type: "secondary",
+      type: "primary",
     },
   },
 ];

@@ -63,7 +63,7 @@ const WhyMarkOne = () => {
         {/* CTA button */}
         <div className="flex gap-3 z-10">
           <Link to="/contact">
-            <Button type="primary" size="lg" label="Get in Touch" />
+            <Button type="secondary" size="lg" label="Get in Touch" />
           </Link>
         </div>
         {/* <p className="mt-3 text-center text-sm font-medium text-white max-w-2xl mx-auto">

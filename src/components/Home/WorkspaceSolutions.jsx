@@ -26,7 +26,7 @@ const WorkspaceSolutions = () => {
       <div className="z-10">
         <Link to="/contact">
           <Button
-            type="primary"
+            type="secondary"
             size="lg"
             label="Explore Workspace Solutions"
           />

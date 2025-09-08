@@ -12,9 +12,7 @@ const Button = ({
     type === "primary"
       ? "from-red-700 to-red-500 hover:from-red-500 hover:to-red-700 text-white"
       : type === "secondary"
-      ? "border border-gray-300 from-gray-300 to-gray-100 hover:from-gray-50 hover:to-gray-100 text-gray-900"
-      : type === "tertiary"
-      ? "border border-2 border-red-600 hover:border-red-400 text-red-600 hover:text-red-500"
+      ? "border border-red-400 from-red-700 to-red-500 hover:from-red-500 hover:to-red-700 text-white shadow-red-900/75"
       : "";
 
   let buttonSize =
@@ -26,7 +24,7 @@ const Button = ({
     <button
       type="submit"
       disabled={disabled}
-      className={`bg-gradient-to-tr text-center rounded-sm shadow-md transition duration-500 cursor-pointer ${buttonClass} ${buttonSize} ${buttonClassName}`}
+      className={`bg-gradient-to-tr text-center min-w-40 rounded-sm shadow-md transition duration-500 cursor-pointer ${buttonClass} ${buttonSize} ${buttonClassName}`}
     >
       {children || label || (Icon && <Icon className={iconClass} />)}
     </button>
